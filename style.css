@@ -1,0 +1,48 @@
+/* Element selector */
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Class selector */
+.container {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+/* ID selector */
+#main-title {
+    color: darkblue;
+}
+
+/* Navigation */
+nav ul {
+    display: flex;
+    list-style: none;
+    background: black;
+    padding: 10px;
+}
+
+nav ul li {
+    margin-right: 15px;
+}
+
+/* Hover effect */
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: yellow;
+}
+
+/* Box styling */
+section {
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid gray;
+    background-color: white;
+}
